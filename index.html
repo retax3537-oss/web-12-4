@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="한 학기 웹프로그래밍 학습 내용을 담은 캡스톤 포트폴리오 웹사이트">
+  <title>웹프로그래밍 캡스톤 포트폴리오 | 이주현</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <p class="badge">AI·SW Capstone Project</p>
+        <h1>이주현의 웹프로그래밍 캡스톤</h1>
+      </div>
+      <nav aria-label="주요 섹션 이동">
+        <ul class="nav-list">
+          <li><a href="#overview">1~2단계 개요</a></li>
+          <li><a href="#projects">3~4단계 학습 카드</a></li>
+          <li><a href="#interactive">5단계 실습 위젯</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="overview" class="panel">
+      <h2>한 학기 학습 요약</h2>
+      <p>
+        시맨틱 마크업, CSS 변수와 Flexbox/Grid 반응형 레이아웃, 그리고 상태 기반 JavaScript DOM 조작까지
+        한 학기 핵심 내용을 한 페이지에 모았습니다.
+      </p>
+    </section>
+
+    <section id="projects" class="panel">
+      <div class="section-head">
+        <h2>주요 학습 모듈</h2>
+        <div class="filter-group" role="group" aria-label="모듈 필터">
+          <button type="button" class="filter-btn active" data-filter="all">전체</button>
+          <button type="button" class="filter-btn" data-filter="html-css">HTML·CSS</button>
+          <button type="button" class="filter-btn" data-filter="js">JavaScript</button>
+        </div>
+      </div>
+
+      <div id="card-grid" class="card-grid"></div>
+    </section>
+
+    <section id="interactive" class="panel">
+      <h2>학습 체크리스트</h2>
+      <form id="todo-form" class="todo-form">
+        <label for="todo-input" class="sr-only">새 학습 항목</label>
+        <input id="todo-input" type="text" placeholder="제출 전 점검할 항목을 입력하세요">
+        <button type="submit" class="btn-primary">추가</button>
+      </form>
+      <p class="todo-status">남은 항목: <strong id="remaining-count">0</strong>개</p>
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>2026 Web Programming Capstone · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
